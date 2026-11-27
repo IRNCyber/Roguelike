@@ -1,0 +1,10 @@
+[package]
+name = "roguelike-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+roguelike-core.workspace = true
+roguelike-content.workspace = true

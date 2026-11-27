@@ -1,0 +1,18 @@
+[package]
+name = "game"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bevy = { version = "0.19", default-features = false, features = ["2d", "ui", "bevy_text", "bevy_window", "bevy_winit", "x11", "wayland", "default_font"] }
+roguelike-core.workspace = true
+roguelike-content.workspace = true
+bincode = "1.3"
+zstd = "0.13"
+ron.workspace = true
+serde.workspace = true
+
+[features]
+audio = ["bevy/bevy_audio", "bevy/wav"]
